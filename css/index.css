@@ -1,0 +1,296 @@
+body {
+  display: grid;
+  width: 100%;
+  margin: 0px;
+  background-image: url("../images/law2.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-color: #cccccc;
+}
+
+.icon {
+  padding-right: 100px;
+  padding-left: 70px;
+  position: relative;
+  top: 5px;
+  left: 5px;
+  text-align: center;
+}
+.icons {
+  text-align: center;
+  padding-right: 100px;
+  padding-left: 100px;
+  position: relative;
+  top: 5px;
+  margin-top: -50px;
+}
+
+.gridContainer {
+  display: flex;
+  width: 100%;
+  margin-top: 0%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.gridContainer div div ul li a {
+  font-size: 1.5em;
+}
+
+ul li {
+  list-style: none;
+  color: #cccccc;
+}
+ol li {
+  list-style-type: circle;
+  color: #cccccc;
+}
+p {
+  font-family: sans-serif;
+  text-align: justify;
+  font-style: normal;
+  color: white;
+  /* min-height: 45vh; */
+}
+
+.content div h1 {
+  text-align: center;
+  color: #cccccc;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+
+  height: 50px;
+  align-items: center;
+  bottom: 0;
+  justify-items: center;
+  margin-top: 30px;
+}
+.topnav {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  z-index: 1;
+  color: black;
+}
+
+footer a i {
+  color: black;
+}
+
+img {
+  /* margin: auto; */
+  margin-left: 0%;
+
+  border-radius: 20%;
+
+  max-width: 200px;
+  margin-top: 0%;
+  margin-top: 5px;
+}
+
+.topNavBar {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  background-color: rgba(0, 0, 0, 0.309);
+}
+
+.topBarMenu {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  height: 50px;
+  align-items: center;
+  bottom: 0;
+  justify-items: center;
+  margin-top: 30px;
+}
+
+.content {
+  display: grid;
+  margin: 0% 5% 0% 5%;
+}
+
+button {
+  border-radius: 10px;
+}
+
+textarea {
+  width: 100%;
+  border: solid;
+  height: 80px;
+}
+
+.skillsItem {
+  margin-bottom: 50px;
+  padding-bottom: 10px;
+  word-spacing: 25px;
+  color: white;
+}
+
+.contactStyle {
+  text-align: center;
+  padding: 30px;
+}
+.Happy {
+  text-align: center;
+  padding-left: 30px;
+}
+h1 {
+  text-align: center;
+  color: #f3f3f3;
+}
+h2 {
+  color: #f3f3f3;
+}
+h3 {
+  color: #f3f3f3;
+}
+h4 {
+  color: #f3f3f3;
+}
+.skills {
+  margin-top: 50px;
+}
+.loader-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.loader p {
+  text-align: right;
+}
+.loader {
+  border: 16px solid #f3f3f3;
+  /* border-top: 16px solid navy;  */
+  border-radius: 50%;
+  width: 320px;
+  height: 320px;
+  animation: spin 5s linear infinite;
+}
+.card {
+  /* width: 100%; */
+  max-width: 100%;
+  /* background-color: #fff; */
+  border-radius: 12px;
+  overflow: hidden; /* Ensures image corners match card rounding */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  font-family: sans-serif;
+  display: flex;
+  /* flex-direction: column; */
+}
+
+/* Hover effect for interactivity */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-content {
+  padding: 20px;
+}
+
+/* .card-title {
+  margin: 0 0 10px;
+  font-size: 1.5rem;
+} */
+
+.card-description {
+  color: white;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+.card-container {
+  display: flex; /* This aligns items horizontally */
+  flex-direction: column;
+  align-items: center; /* This allows cards to move to the next line on small screens */
+  gap: 20px; /* Adds space between the cards */
+  /* justify-content: center; Centers the cards on the page */
+  padding: 20px;
+}
+/* .card-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+} */
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@media screen and (max-width: 1200px) {
+  img {
+    margin: auto;
+    margin-top: 15px;
+    border-radius: 50%;
+    width: 50%;
+  }
+
+  .gridContainer {
+    display: grid;
+    grid-gap: 150px;
+  }
+
+  .topNavBar .icon {
+    margin-right: 10%;
+    text-align: right;
+  }
+
+  .icons {
+    margin-bottom: 50px;
+    padding-right: 100px;
+    position: relative;
+    top: 5px;
+  }
+  p {
+    /* margin-bottom: 70px; */
+    margin: 0 0 10px 0;
+    color: #cccccc;
+  }
+  .skillsItem {
+    margin-top: -30px;
+    color: #cccccc;
+  }
+  .skillsPage {
+    margin-left: -10em;
+    color: #f3f3f3;
+  }
+  .skills {
+    margin-top: 50px;
+    text-align: center;
+    padding-left: 10px;
+    margin-bottom: 20px;
+  }
+  h2 {
+    text-align: center;
+    padding-left: 100px;
+    margin-bottom: 50px;
+    color: #cccccc;
+  }
+}
