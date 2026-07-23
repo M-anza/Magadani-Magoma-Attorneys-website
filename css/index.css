@@ -2,7 +2,7 @@ body {
   display: grid;
   width: 100%;
   margin: 0px;
-  background-image: url("../images/law2.jpg");
+  background-image: url("../images/background.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -10,6 +10,59 @@ body {
   background-color: #cccccc;
 }
 
+.hero-container {
+    display: flex;
+    align-items:center;
+    justify-content: flex-start;
+    gap: 50px;
+    margin-top: -10px;     
+    padding: 10px 20px 60px; 
+    flex-wrap:wrap;
+}
+
+.hero-logo {
+    width: 500px;
+    height: auto;
+    border-radius: 20%;
+    margin-left: 0;
+    flex-shrink: 0;
+    color:white;
+}
+
+.hero-text {
+    max-width: 600px;
+    text-align: left;
+}
+
+.hero-text h1,
+.tagline {
+    text-align: left;
+}
+
+.tagline {
+    color:white;
+    font-size: 1.6rem;
+    font-weight: bold;
+    font-style: italic; 
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+.company-overview {
+    margin-top: -40px;
+}
+#about {
+    margin-top: -70px;
+    /* padding-top: 40px; */
+}
+.card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin-top: -20px;
+}
 .icon {
   padding-right: 100px;
   padding-left: 70px;
@@ -61,7 +114,210 @@ p {
   text-align: center;
   color: #cccccc;
 }
+/* Labour Card Front */
+.labour-card .card-front {
+    background-image: url("../images/labour.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
 
+/* Dark overlay for readability */
+.labour-card .card-front::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+}
+
+/* Keep text above the overlay */
+.labour-card .card-front h3 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    text-align: center;
+}
+
+/* Civil Litigation Card */
+.civil-card .card-front {
+    /* background-image: url("../images/civil.jpg"); */
+    background-image: url("../images/law.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* position: relative; */
+    color: white;
+}
+
+.civil-card .card-front::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+}
+
+.civil-card .card-front h3 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    text-align: center;
+}
+/* Commercial Law Card */
+.commercial-card .card-front {
+    background-image: url("../images/civil.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* position: relative; */
+    color: white;
+    overflow: hidden;
+    
+}
+
+/* Dark overlay */
+.commercial-card .card-front::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    font-size: 16px;
+    overflow-y: auto;
+    text-align: left;
+    /* line-height:normal;
+    padding: 0 15px; */
+}
+.commercial-card .card-back {
+    display: block;
+    background: white;
+    color: #333;
+    transform: rotateY(180deg);
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: left;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    overflow-wrap: break-word;
+}
+/* Text above overlay */
+.commercial-card .card-front h3 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    text-align: center;
+}
+/* Family Law Card */
+.family-card .card-front {
+    background-image: url("../images/family.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* position: relative; */
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark overlay */
+.family-card .card-front::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* Keep text above the overlay */
+.family-card .card-front h3 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    text-align: center;
+}
+.family-card .card-back {
+    display: block;
+    background: white;
+    color: #333;
+    transform: rotateY(180deg);
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: left;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    overflow-wrap: break-word;
+}
+/* Corporate Law Card */
+.corporate-card .card-front {
+    background-image: url("../images/hand_shanke.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* position: relative; */
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark overlay */
+.corporate-card .card-front::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+}
+
+/* Keep text above the overlay */
+.corporate-card .card-front h3 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    text-align: center;
+}
+/* Estate Planning & Wills Card */
+.estate-card .card-front {
+    background-image: url("../images/will.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* position: relative; */
+    color: white;
+    overflow: hidden;
+    
+}
+
+/* Dark overlay */
+.estate-card .card-front::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+    font-size: 10px;
+    line-height: 1.4;
+    padding: 0 15px;
+}
+.estate-card .card-back {
+    display: block;
+    background: white;
+    color: #333;
+    transform: rotateY(180deg);
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: left;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    overflow-wrap: break-word;
+}
+
+/* Keep text above the overlay */
+.estate-card .card-front h3 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    text-align: center;
+}
 footer {
   position: fixed;
   bottom: 0;
@@ -207,10 +463,6 @@ h4 {
   padding: 20px;
 }
 
-/* .card-title {
-  margin: 0 0 10px;
-  font-size: 1.5rem;
-} */
 
 .card-description {
   color: white;
@@ -219,22 +471,196 @@ h4 {
   margin-bottom: 20px;
 }
 .card-container {
-  display: flex; /* This aligns items horizontally */
+  display: flex; 
   flex-direction: column;
-  align-items: center; /* This allows cards to move to the next line on small screens */
-  gap: 20px; /* Adds space between the cards */
-  /* justify-content: center; Centers the cards on the page */
+  align-items: center; 
+  gap: 20px;
   padding: 20px;
 }
-/* .card-btn {
-  background-color: #007bff;
-  color: white;
-  border: none;
-  padding: 10px 15px;
-  border-radius: 4px;
-  cursor: pointer;
-  width: 100%;
-} */
+
+/* GRID */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+/* CARD */
+.flipcard-container {
+    perspective: 1000px;
+}
+
+.flipcard {
+    width: 100%;
+    height: 220px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+/* Flip on hover */
+.flipcard-container:hover .flipcard {
+    transform: rotateY(180deg);
+}
+
+/* Faces */
+.flipcard-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Front */
+.card-front {
+    background: #020c29;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Back */
+.card-back {
+    background: white;
+    color: #333;
+    transform: rotateY(180deg);
+    font-size: 18px;
+    line-height: 1.5;
+}
+/* CONTAINER */
+.contact-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.contact-info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-info h2 {
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.contact-info i {
+    margin-right: 10px;
+    color: #1e3a8a;
+}
+
+/* RIGHT SIDE FORM */
+.contact-form {
+    flex: 1;
+    min-width: 280px;
+}
+
+/* FORM CONTAINER */
+.contact-form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* GROUP */
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* INPUTS */
+input, select, textarea {
+    width: 100%;
+    padding: 14px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    background: #fafafa;
+    transition: all 0.3s ease;
+}
+
+/* FOCUS EFFECT */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #1e3a8a;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+}
+
+/* PLACEHOLDER */
+::placeholder {
+    color: #999;
+}
+
+/* TEXTAREA */
+textarea {
+    resize: none;
+}
+
+/* BUTTON */
+button {
+    background: linear-gradient(135deg, #1e3a8a, #162d6b);
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.3);
+}
+
+/* BUTTON CLICK */
+button:active {
+    transform: scale(0.98);
+}
+  .whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    font-size: 24px;
+    padding: 15px;
+    border-radius: 50%;
+    text-align: center;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.whatsapp-float:hover {
+    background-color: #1ebe5d;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+}
 
 @keyframes spin {
   0% {
@@ -243,6 +669,7 @@ h4 {
   100% {
     transform: rotate(360deg);
   }
+  
 }
 @media screen and (max-width: 1200px) {
   img {
@@ -293,4 +720,5 @@ h4 {
     margin-bottom: 50px;
     color: #cccccc;
   }
+
 }
