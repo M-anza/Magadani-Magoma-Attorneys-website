@@ -1,141 +1,3 @@
-/* body {
-  display: grid;
-  width: 100%;
-  margin: 0px;
-  background-image: url("../images/background.jpg");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  background-color: #cccccc;
-} */
-
-/* .hero-container {
-    display: flex;
-    align-items:center;
-    justify-content: flex-start;
-    gap: 50px;
-    margin-top: -10px;     
-    padding: 10px 20px 60px; 
-    flex-wrap:wrap;
-} */
-/* 
-.hero-logo {
-    width: 500px;
-    height: auto;
-    border-radius: 20%;
-    margin-left: 0;
-    flex-shrink: 0;
-    color:white;
-}
-
-.hero-text {
-    max-width: 600px;
-    text-align: left;
-} */
-
-/* .hero-text h1,
-.tagline {
-    text-align: left;
-} */
-
-/* .tagline {
-    color:white;
-    font-size: 1.6rem;
-    font-weight: bold;
-    font-style: italic; 
-    letter-spacing: 2px;
-    margin-bottom: 20px;
-    text-align: left;
-}
-.company-overview {
-    margin-top: -40px;
-} */
-/* #about {
-    margin-top: -70px;
-    
-}
-.card-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-    padding: 0;
-    margin-top: -20px;
-}
-.icon {
-  padding-right: 100px;
-  padding-left: 70px;
-  position: relative;
-  top: 5px;
-  left: 5px;
-  text-align: center;
-}
-.icons {
-  text-align: center;
-  padding-right: 100px;
-  padding-left: 100px;
-  position: relative;
-  top: 5px;
-  margin-top: -50px;
-}
-
-.gridContainer {
-  display: flex;
-  width: 100%;
-  margin-top: 0%;
-}
-
-a {
-  text-decoration: none;
-}
-
-.gridContainer div div ul li a {
-  font-size: 1.5em;
-}
-
-ul li {
-  list-style: none;
-  color: #cccccc;
-}
-ol li {
-  list-style-type: circle;
-  color: #cccccc;
-} */
-/* p {
-  font-family: sans-serif;
-  text-align: justify;
-  font-style: normal;
-  color: white;
-}
-
-.content div h1 {
-  text-align: center;
-  color: #cccccc;
-} */
-
-/* .labour-card .card-front {
-    background-image: url("../images/labour.jpg");
-    background-size: cover;
-    background-position: center;
-    color: white;
-}
-
-.labour-card .card-front::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
-    border-radius: 12px;
-} */
-
-/* Keep text above the overlay */
-/* .labour-card .card-front h3 {
-    position: relative;
-    z-index: 1;
-    margin: 0;
-    text-align: center;
-} */
 body {
     margin: 0;
     width: 100%;
@@ -157,7 +19,6 @@ body {
     align-items: center;
     justify-content: flex-start;
     gap: 50px;
-    max-width: 1400px;
     margin: 0 auto;
     padding: 20px 40px 50px;
     flex-wrap: wrap;
@@ -165,7 +26,7 @@ body {
 
 .hero-logo {
     width: 100%;
-    max-width: 450px;
+    max-width: 300px;
     height: auto;
     border-radius: 20%;
     flex-shrink: 0;
@@ -177,7 +38,6 @@ body {
 }
 
 .hero-text h1 {
-    font-size: clamp(2rem, 5vw, 3.5rem);
     color: white;
     text-align: left;
     margin-bottom: 10px;
@@ -185,12 +45,11 @@ body {
 
 .tagline {
     color: white;
-    font-size: clamp(1rem, 2vw, 1.7rem);
     font-weight: bold;
     font-style: italic;
     letter-spacing: 2px;
     margin-bottom: 25px;
-    text-align: left;
+    text-align: center;
 }
 
 .company-overview {
@@ -207,7 +66,7 @@ body {
 =========================== */
 
 #about {
-    margin-top: -30px;
+    margin-top: -40px;
     padding: 20px;
 }
 
@@ -278,46 +137,47 @@ p {
 
 .labour-card .card-front {
     background: url("../images/labour.jpg") center/cover no-repeat;
-    position: relative;
+     position: relative;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
     color: white;
+    font-weight: bold;
+    font-size: 22px;
+
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
 .labour-card .card-front::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,.45);
+    background: rgba(0, 0, 0, 0.45);
     border-radius: 12px;
+    z-index: 1;
 }
 
 .labour-card .card-front h3 {
     position: relative;
-    z-index: 1;
+    z-index: 2;
+
+    width: 100%;
     margin: 0;
-}
+    padding: 0;
 
-/* ===========================
-   CIVIL CARD
-=========================== */
-
-.civil-card .card-front {
-    background: url("../images/law.jpg") center/cover no-repeat;
-    position: relative;
+    text-align: center;
     color: white;
+    font-size: 22px;
+    line-height: 1.3;
 }
 
-.civil-card .card-front::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0,0,0,.45);
-    border-radius: 12px;
-}
-
-.civil-card .card-front h3 {
-    position: relative;
-    z-index: 1;
-}
 
 /* ===========================
    RESPONSIVE
@@ -386,135 +246,8 @@ p {
 
 }
 /* Second part */
-/* Civil Litigation Card */
-/* .civil-card .card-front {
-    background-image: url("../images/law.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    color: white;
-} */
 
-/* .civil-card .card-front::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
-    border-radius: 12px;
-} */
 
-/* .civil-card .card-front h3 {
-    position: relative;
-    z-index: 1;
-    margin: 0;
-    text-align: center;
-} */
-/* Commercial Law Card */
-/* .commercial-card .card-front {
-    background-image: url("../images/civil.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    color: white;
-    overflow: hidden;
-    
-} */
-
-/* Dark overlay */
-/* .commercial-card .card-front::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
-    font-size: 16px;
-    overflow-y: auto;
-    text-align: left;
-} */
-/* .commercial-card .card-back {
-    display: block;
-    background: white;
-    color: #333;
-    transform: rotateY(180deg);
-    font-size: 16px;
-    line-height: 1.4;
-    text-align: left;
-    padding: 15px;
-    box-sizing: border-box;
-    overflow-y: auto;
-    overflow-wrap: break-word;
-} */
-/* Text above overlay */
-/* .commercial-card .card-front h3 {
-    position: relative;
-    z-index: 2;
-    margin: 0;
-    text-align: center;
-} */
-/* Family Law Card */
-/* .family-card .card-front {
-    background-image: url("../images/family.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    color: white;
-    overflow: hidden;
-} */
-
-/* Dark overlay */
-/* .family-card .card-front::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
-} */
-
-/* Keep text above the overlay */
-/* .family-card .card-front h3 {
-    position: relative;
-    z-index: 2;
-    margin: 0;
-    text-align: center;
-}
-.family-card .card-back {
-    display: block;
-    background: white;
-    color: #333;
-    transform: rotateY(180deg);
-    font-size: 16px;
-    line-height: 1.4;
-    text-align: left;
-    padding: 15px;
-    box-sizing: border-box;
-    overflow-y: auto;
-    overflow-wrap: break-word;
-} */
-/* Corporate Law Card */
-/* .corporate-card .card-front {
-    background-image: url("../images/hand_shanke.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    /* position: relative; */
-    /* color: white;
-    overflow: hidden; */
-/* }  */
-
-/* Dark overlay */
-/* .corporate-card .card-front::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
-    border-radius: 12px;
-} */
-
-/* Keep text above the overlay */
-/* .corporate-card .card-front h3 {
-    position: relative;
-    z-index: 2;
-    margin: 0;
-    text-align: center;
-} */
  /* ==========================================
    CIVIL LITIGATION CARD
 ========================================== */
@@ -522,22 +255,50 @@ p {
 .civil-card .card-front {
     background: url("../images/law.jpg") center/cover no-repeat;
     position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
     color: white;
+    font-weight: bold;
+    font-size: 22px;
+
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
+/* Dark overlay */
 .civil-card .card-front::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,.45);
+
+    background: rgba(0, 0, 0, 0.45);
+
     border-radius: 12px;
+    z-index: 1;
 }
 
+/* Civil Litigation title */
 .civil-card .card-front h3 {
     position: relative;
     z-index: 2;
+
+    width: 100%;
     margin: 0;
+    padding: 0;
+
     text-align: center;
+    color: white;
+
+    font-size: 22px;
+    line-height: 1.3;
 }
 
 /* ==========================================
@@ -547,37 +308,71 @@ p {
 .commercial-card .card-front {
     background: url("../images/civil.jpg") center/cover no-repeat;
     position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
     color: white;
+    font-weight: bold;
+    font-size: 22px;
+
+    padding: 20px;
+    box-sizing: border-box;
     overflow: hidden;
 }
 
+/* Dark overlay */
 .commercial-card .card-front::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,.45);
+
+    background: rgba(0, 0, 0, 0.45);
+
     border-radius: 12px;
+    z-index: 1;
 }
 
+/* Commercial Law title */
 .commercial-card .card-front h3 {
     position: relative;
     z-index: 2;
+
+    width: 100%;
     margin: 0;
+    padding: 0;
+
     text-align: center;
+    color: white;
+
+    font-size: 22px;
+    line-height: 1.3;
 }
 
+/* Commercial Law back */
 .commercial-card .card-back {
     background: white;
     color: #333;
+
     transform: rotateY(180deg);
+
     display: flex;
     align-items: center;
     justify-content: flex-start;
+
     padding: 18px;
     box-sizing: border-box;
+
     overflow-y: auto;
-    text-align: justify;
+
+    text-align: left;
     line-height: 1.5;
+
     font-size: clamp(13px, 1.5vw, 16px);
 }
 
@@ -585,40 +380,76 @@ p {
    FAMILY LAW CARD
 ========================================== */
 
+
+/* Family Law Card */
 .family-card .card-front {
     background: url("../images/family.jpg") center/cover no-repeat;
     position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
     color: white;
+    font-weight: bold;
+    font-size: 22px;
+
+    padding: 20px;
+    box-sizing: border-box;
     overflow: hidden;
 }
 
+/* Dark overlay */
 .family-card .card-front::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,.45);
+
+    background: rgba(0, 0, 0, 0.45);
+
     border-radius: 12px;
+    z-index: 1;
 }
 
+/* Family Law title */
 .family-card .card-front h3 {
     position: relative;
     z-index: 2;
+
+    width: 100%;
     margin: 0;
+    padding: 0;
+
     text-align: center;
+    color: white;
+
+    font-size: 22px;
+    line-height: 1.3;
 }
 
+/* Family Law back */
 .family-card .card-back {
     background: white;
     color: #333;
+
     transform: rotateY(180deg);
+
     display: flex;
     align-items: center;
     justify-content: flex-start;
+
     padding: 18px;
     box-sizing: border-box;
+
     overflow-y: auto;
-    text-align: justify;
+
+    text-align: left;
     line-height: 1.5;
+
     font-size: clamp(13px, 1.5vw, 16px);
 }
 
@@ -629,23 +460,72 @@ p {
 .corporate-card .card-front {
     background: url("../images/hand_shanke.jpg") center/cover no-repeat;
     position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
     color: white;
+    font-weight: bold;
+    font-size: 22px;
+
+    padding: 20px;
+    box-sizing: border-box;
     overflow: hidden;
 }
 
+/* Dark overlay */
 .corporate-card .card-front::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,.45);
+
+    background: rgba(0, 0, 0, 0.45);
+
     border-radius: 12px;
+    z-index: 1;
 }
 
+/* Corporate Law title */
 .corporate-card .card-front h3 {
     position: relative;
     z-index: 2;
+
+    width: 100%;
     margin: 0;
+    padding: 0;
+
     text-align: center;
+    color: white;
+
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+/* Corporate Law back */
+.corporate-card .card-back {
+    background: white;
+    color: #333;
+
+    transform: rotateY(180deg);
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 18px;
+    box-sizing: border-box;
+
+    overflow-y: auto;
+
+    text-align: left;
+    line-height: 1.5;
+
+    font-size: clamp(13px, 1.5vw, 16px);
 }
 
 /* ==========================================
@@ -673,136 +553,7 @@ p {
 
 }
 /* 3rd part */
-/* Estate Planning & Wills Card */
-/* .estate-card .card-front {
-    background-image: url("../images/will.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat; */
-    /* position: relative; */
-    /* color: white;
-    overflow: hidden;
-    
-} */
 
-/* Dark overlay */
-/* .estate-card .card-front::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
-    border-radius: 12px;
-    font-size: 10px;
-    line-height: 1.4;
-    padding: 0 15px;
-}
-.estate-card .card-back {
-    display: block;
-    background: white;
-    color: #333;
-    transform: rotateY(180deg);
-    font-size: 16px;
-    line-height: 1.4;
-    text-align: left;
-    padding: 15px;
-    box-sizing: border-box;
-    overflow-y: auto;
-    overflow-wrap: break-word;
-} */
-
-/* Keep text above the overlay */
-/* .estate-card .card-front h3 {
-    position: relative;
-    z-index: 2;
-    margin: 0;
-    text-align: center;
-}
-footer {
-  position: fixed;
-  bottom: 0;
-  width: 100%;
-  display: grid;
-  grid-template-rows: 1fr;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-
-  height: 50px;
-  align-items: center;
-  bottom: 0;
-  justify-items: center;
-  margin-top: 30px;
-}
-.topnav {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  z-index: 1;
-  color: black;
-}
-
-footer a i {
-  color: black;
-} */
-
-/* img { */
-  /* margin-left: 0%;
-
-  border-radius: 20%;
-
-  max-width: 200px;
-  margin-top: 0%;
-  margin-top: 5px;
-}
-
-.topNavBar {
-  display: grid;
-  grid-template-columns: 1fr 3fr;
-  background-color: rgba(0, 0, 0, 0.309);
-}
-
-.topBarMenu {
-  position: fixed;
-  bottom: 0;
-  width: 100%;
-  display: grid;
-  grid-template-rows: 1fr;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  height: 50px;
-  align-items: center;
-  bottom: 0;
-  justify-items: center;
-  margin-top: 30px;
-} */
-
-/* .content {
-  display: grid;
-  margin: 0% 5% 0% 5%;
-}
-
-button {
-  border-radius: 10px;
-}
-
-textarea {
-  width: 100%;
-  border: solid;
-  height: 80px;
-}
-
-.skillsItem {
-  margin-bottom: 50px;
-  padding-bottom: 10px;
-  word-spacing: 25px;
-  color: white;
-}
-
-.contactStyle {
-  text-align: center;
-  padding: 30px;
-}
-.Happy {
-  text-align: center;
-  padding-left: 30px;
-} */
 
 
 /* ==========================================
@@ -812,38 +563,72 @@ textarea {
 .estate-card .card-front {
     background: url("../images/will.jpg") center/cover no-repeat;
     position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
     color: white;
+    font-weight: bold;
+    font-size: 22px;
+
+    padding: 20px;
+    box-sizing: border-box;
     overflow: hidden;
 }
 
+/* Dark overlay */
 .estate-card .card-front::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,.45);
+
+    background: rgba(0, 0, 0, 0.45);
+
     border-radius: 12px;
+    z-index: 1;
 }
 
+/* Estate Planning & Wills title */
 .estate-card .card-front h3 {
     position: relative;
     z-index: 2;
+
+    width: 100%;
     margin: 0;
+    padding: 0;
+
     text-align: center;
+    color: white;
+
+    font-size: 22px;
+    line-height: 1.3;
 }
 
+/* Estate Planning & Wills back */
 .estate-card .card-back {
     background: white;
     color: #333;
+
     transform: rotateY(180deg);
+
     display: flex;
     align-items: center;
     justify-content: flex-start;
+
     padding: 18px;
     box-sizing: border-box;
+
     overflow-y: auto;
     overflow-wrap: break-word;
-    text-align: justify;
+
+    text-align: left;
     line-height: 1.5;
+
     font-size: clamp(13px, 1.5vw, 16px);
 }
 
@@ -932,21 +717,6 @@ textarea {
     min-height: 120px;
 }
 
-/* ==========================================
-   MISC
-========================================== */
-
-.skillsItem {
-    margin-bottom: 40px;
-    word-spacing: 10px;
-    color: white;
-}
-
-.contactStyle,
-.Happy {
-    text-align: center;
-    padding: 20px;
-}
 
 /* ==========================================
    TABLET
@@ -1008,160 +778,7 @@ textarea {
 
 }
 /* 4th part */
-/* h1 {
-  text-align: center;
-  color: #f3f3f3;
-}
-h2 {
-  color: #f3f3f3;
-}
-h3 {
-  color: #f3f3f3;
-}
-h4 {
-  color: #f3f3f3;
-}
-.skills {
-  margin-top: 50px;
-}
-.loader-container {
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-.loader p {
-  text-align: right;
-}
-.loader {
-  border: 16px solid #f3f3f3; */
-  /* border-top: 16px solid navy;  */
-  /* border-radius: 50%;
-  width: 320px;
-  height: 320px;
-  animation: spin 5s linear infinite;
-}
-.card {
-  max-width: 100%;
-  border-radius: 12px;
-  overflow: hidden; 
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-  font-family: sans-serif;
-  display: flex;
-} */
 
-/* Hover effect for interactivity */
-/* .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-} */
-
-/* .card-content {
-  padding: 20px;
-}
-
-
-.card-description {
-  color: white;
-  font-size: 0.95rem;
-  line-height: 1.4;
-  margin-bottom: 20px;
-}
-.card-container {
-  display: flex; 
-  flex-direction: column;
-  align-items: center; 
-  gap: 20px;
-  padding: 20px;
-} */
-
-/* GRID */
-/* .card-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
-    padding: 20px;
-} */
-
-/* CARD */
-/* .flipcard-container {
-    perspective: 1000px;
-}
-
-.flipcard {
-    width: 100%;
-    height: 220px;
-    position: relative;
-    transform-style: preserve-3d;
-    transition: transform 0.6s;
-}
-
-/* Flip on hover */
-/* .flipcard-container:hover .flipcard {
-    transform: rotateY(180deg);
-}  */
-
-/* Faces */
-/* .flipcard-face {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    border-radius: 12px;
-    backface-visibility: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    text-align: center;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-} */
-
-/* Front */
-/* .card-front {
-    background: #020c29;
-    color: white;
-    font-weight: bold;
-    font-size: 18px;
-} */
-
-/* Back */
-/* .card-back {
-    background: white;
-    color: #333;
-    transform: rotateY(180deg);
-    font-size: 18px;
-    line-height: 1.5;
-} */
-/* CONTAINER */
-/* .contact-container {
-    display: flex;
-    gap: 40px;
-    padding: 40px;
-    flex-wrap: wrap;
-} */
-
-/* LEFT SIDE */
-/* .contact-info {
-    flex: 1;
-    min-width: 280px;
-}
-
-.contact-info h2 {
-    margin-bottom: 20px;
-}
-
-.contact-info p {
-    margin: 10px 0;
-    font-size: 14px;
-}
-
-.contact-info i {
-    margin-right: 10px;
-    color: #1e3a8a;
-} */
 
 /* ==========================================
    HEADINGS
@@ -1399,165 +1016,7 @@ h4 {
 }
 /* 5th part  */
 
-/* RIGHT SIDE FORM */
-/* .contact-form {
-    flex: 1;
-    min-width: 280px;
-} */
 
-/* FORM CONTAINER */
-/* .contact-form {
-    background: #ffffff;
-    padding: 30px;
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-} */
-
-/* GROUP */
-/* .form-group {
-    margin-bottom: 20px;
-    position: relative;
-} */
-
-/* INPUTS */
-/* input, select, textarea {
-    width: 100%;
-    padding: 14px 14px;
-    border-radius: 10px;
-    border: 1px solid #ddd;
-    font-size: 14px;
-    background: #fafafa;
-    transition: all 0.3s ease;
-} */
-
-/* FOCUS EFFECT */
-/* input:focus, select:focus, textarea:focus {
-    outline: none;
-    border-color: #1e3a8a;
-    background: #fff;
-    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
-} */
-
-/* PLACEHOLDER */
-/* ::placeholder {
-    color: #999;
-} */
-
-/* TEXTAREA */
-/* textarea {
-    resize: none;
-} */
-
-/* BUTTON */
-/* button {
-    background: linear-gradient(135deg, #1e3a8a, #162d6b);
-    color: white;
-    border: none;
-    padding: 14px;
-    width: 100%;
-    border-radius: 10px;
-    cursor: pointer;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-    transition: all 0.3s ease;
-} */
-
-/* BUTTON HOVER */
-/* button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.3);
-} */
-
-/* BUTTON CLICK */
-/* button:active {
-    transform: scale(0.98);
-} */
-  /* .whatsapp-float {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background-color: #25D366;
-    color: white;
-    font-size: 24px;
-    padding: 15px;
-    border-radius: 50%;
-    text-align: center;
-    z-index: 1000;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-}
-
-.whatsapp-float:hover {
-    background-color: #1ebe5d;
-} */
-
-/* MOBILE */
-/* @media (max-width: 768px) {
-    .contact-container {
-        flex-direction: column;
-        padding: 20px;
-    }
-} */
-
-/* @keyframes spin {
-  0% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(360deg);
-  }
-  
-}
-@media screen and (max-width: 1200px) {
-  img {
-    margin: auto;
-    margin-top: 15px;
-    border-radius: 50%;
-    width: 50%;
-  }
-
-  .gridContainer {
-    display: grid;
-    grid-gap: 150px;
-  }
-
-  .topNavBar .icon {
-    margin-right: 10%;
-    text-align: right;
-  } */
-
-  /* .icons {
-    margin-bottom: 50px;
-    padding-right: 100px;
-    position: relative;
-    top: 5px;
-  }
-  p {
-    /* margin-bottom: 70px; */
-    /* margin: 0 0 10px 0;
-    color: #cccccc;
-  } */
-  /* .skillsItem {
-    margin-top: -30px;
-    color: #cccccc;
-  } */
-  /* .skillsPage {
-    margin-left: -10em;
-    color: #f3f3f3;
-  }
-  .skills {
-    margin-top: 50px;
-    text-align: center;
-    padding-left: 10px;
-    margin-bottom: 20px;
-  }
-  h2 {
-    text-align: center;
-    padding-left: 100px;
-    margin-bottom: 50px;
-    color: #cccccc;
-  }  */
-
-/* } */
 /* ==========================================
    CONTACT FORM
 ========================================== */
@@ -1827,7 +1286,7 @@ button:active {
     object-fit: cover;
     border-radius: 15px;
     flex-shrink: 0;
-    border: 4px solid #8B6B3F;
+    /* border: 4px solid #0e1852; */
 }
 
 .team-info {
@@ -1840,7 +1299,7 @@ button:active {
 }
 
 .team-info h4 {
-    color: #c9a96a;
+    color: #24a70a;
     margin-bottom: 20px;
     font-style: italic;
 }

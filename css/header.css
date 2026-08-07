@@ -5,17 +5,11 @@
 .topnav {
   overflow: hidden;
   color: black;
-
-   background-image: url("../images/Magadani_magoma_atttorneys.png");
-   
-
-  
 }
 
 .topnav a {
   float: left;
   display: block;
-  /* color: #f2f2f2; */
   text-align: center;
   padding: 15px 16px;
   text-decoration: none;
