@@ -285,66 +285,82 @@
 
         </div>
 
-<form
-    id="contactForm"
-    action="https://formsubmit.co/magomaanza@gmail.co.za"
-    method="POST">
+<div class="contact-form">
 
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_subject" value="New Website Enquiry">
-    <input type="hidden" name="_template" value="table">
+    <h1>Send a Message</h1>
 
-    <div class="form-group">
-        <input
-            type="text"
-            name="Full Name"
-            placeholder="Full Name"
-            required>
-    </div>
+    <form
+        action="https://formsubmit.co/enquiries@magoma.co.za"
+        method="POST"
+    >
 
-    <div class="form-group">
-        <input
-            type="email"
-            name="Email"
-            placeholder="Email Address"
-            required>
-    </div>
+        <!-- FormSubmit settings -->
+        <input type="hidden" name="_subject"
+            value="New Website Enquiry - Magadani Magoma Attorneys">
 
-    <div class="form-group">
-        <input
-            type="tel"
-            name="Phone Number"
-            placeholder="Phone Number">
-    </div>
+        <input type="hidden" name="_captcha" value="true">
 
-    <div class="form-group">
-        <select name="Service" required>
-            <option value="">Select Service</option>
-            <option>Labour & Employment Law</option>
-            <option>Civil Litigation</option>
-            <option>Commercial Law & Litigation</option>
-            <option>Corporate Law & Governance</option>
-            <option>Family Law</option>
-            <option>Estate Planning & Wills</option>
-        </select>
-    </div>
+        <!-- Prevent FormSubmit redirect -->
+        <input type="hidden" name="_template" value="table">
 
-    <div class="form-group">
-        <textarea
-            name="Message"
-            rows="5"
-            placeholder="How can we be of service?"
-            required></textarea>
-    </div>
+        <div class="form-group">
+            <input
+                type="text"
+                name="name"
+                placeholder="Full Name"
+                required
+            >
+        </div>
 
-    <button type="submit">
-        Send Message
-    </button>
-</form>
+        <div class="form-group">
+            <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                required
+            >
+        </div>
 
-<p id="success-message" style="display:none; color:#2e7d32; font-weight:bold; margin-top:20px;">
+        <div class="form-group">
+            <input
+                type="tel"
+                name="phone"
+                placeholder="Phone Number"
+            >
+        </div>
+
+        <div class="form-group">
+            <select name="service" required>
+                <option value="">Select Service</option>
+                <option>Labour & Employment Law</option>
+                <option>Civil Litigation</option>
+                <option>Commercial Law & Litigation</option>
+                <option>Corporate Law & Governance</option>
+                <option>Family Law</option>
+                <option>Estate Planning & Wills</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <textarea
+                name="message"
+                rows="5"
+                placeholder="How can we be of service?"
+                required
+            ></textarea>
+        </div>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</div>
+
+<!-- <p id="success-message" style="display:none; color:#2e7d32; font-weight:bold; margin-top:20px;">
     ✔ Thank you! Your enquiry has been sent successfully.
-</p>
+</p> -->
         </div>
 
     </div>
